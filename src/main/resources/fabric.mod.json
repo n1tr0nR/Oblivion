@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "oblivion",
+	"version": "${version}",
+	"name": "Oblivion",
+	"description": "One reached toward light and lineage. The other recoiled into silence and severance.",
+	"authors": [
+		"Nitron"
+	],
+	"license": "ARR",
+	"icon": "assets/oblivion/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.rr.oblivion.Oblivion"
+		],
+		"fabric-datagen": [
+			"dev.rr.oblivion.OblivionDataGenerator"
+		]
+	},
+	"mixins": [
+		"oblivion.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
